@@ -220,6 +220,9 @@ __marimo__/
 # ViZDoom runtime config written to the working directory
 _vizdoom.ini
 
+# macOS Finder metadata
+.DS_Store
+
 # Local validator / scorer artifacts
 *.lmp
 
